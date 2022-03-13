@@ -27,6 +27,9 @@ VERSION OF K8S in MINIKUBE: `kubectl version`    CLIENT + SERVER VERSION
 lukasz@lukasz-MS-7B18:~$ *kubectl get nodes*
 ``NAME       STATUS   ROLES                  AGE    VERSION``
 ``minikube   Ready    control-plane,master   6d1h   v1.23.3``
+
+lukasz@lukasz-MS-7B18:~$ **kubectl get pod**
+No resources found in default namespace.
 `
 
 
