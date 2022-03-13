@@ -35,7 +35,10 @@ lukasz@lukasz-MS-7B18:~$ **kubectl get services**
 NAME         TYPE        CLUSTER-IP   EXTERNAL-IP   PORT(S)   AGE
 kubernetes   ClusterIP   10.96.0.1    <none>        443/TCP   3m15s
 
-`
+-------------------------------------------------------------------------------------------
+
+**DEPLOYMENT**
+`kubectl create deployment NAME --image=image [--dry-run] [options]`
 
 
 
