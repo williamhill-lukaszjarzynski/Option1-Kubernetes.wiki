@@ -17,6 +17,19 @@ DR - BACKUP AND RESTORE
 NODE AND POD - smallest unit of K8S, abstraction over container, usually 1 APP per POD,
                each POD gets its own IP address, new IP address on re-creation
 
+3 NODE PROCESSES:
+
+1. KUBELET
+2. KUBE PROXY - forwards the requests
+3. CONTAINER RUNTIME
+
+4 PROCESSES ON MASTER NODE:
+
+1. API SERVER - cluster gateway, is load balanced.
+2. SCHEDULER - where to put the POD
+3. CONTROLLER MANAGER - detects cluster state changes
+4. ETCD - key value store - the cluster brain
+
 SERVICE AND INGRESS - permanent IP address, lifecycle of POD and SERVICE not connected, communication
 
 CONFIGMAP AND SECRET - external configuration of application like URL of database, credentials not in ConfigMap,
