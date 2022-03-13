@@ -17,7 +17,7 @@ DR - BACKUP AND RESTORE
 NODE AND POD - smallest unit of K8S, abstraction over container, usually 1 APP per POD,
                each POD gets its own IP address, new IP address on re-creation
 
-SERVICE AND INGRESS - permanent IP address, lifecycle of POD and SERVICE not connected
+SERVICE AND INGRESS - permanent IP address, lifecycle of POD and SERVICE not connected, communication
 
 CONFIGMAP AND SECRET - external configuration of application like URL of database, credentials not in ConfigMap,
                        used to store secret data like credentials, base64 encoded
