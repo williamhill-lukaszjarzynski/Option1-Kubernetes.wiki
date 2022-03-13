@@ -30,6 +30,11 @@ lukasz@lukasz-MS-7B18:~$ *kubectl get nodes*
 
 lukasz@lukasz-MS-7B18:~$ **kubectl get pod**
 No resources found in default namespace.
+
+lukasz@lukasz-MS-7B18:~$ **kubectl get services**
+NAME         TYPE        CLUSTER-IP   EXTERNAL-IP   PORT(S)   AGE
+kubernetes   ClusterIP   10.96.0.1    <none>        443/TCP   3m15s
+
 `
 
 
