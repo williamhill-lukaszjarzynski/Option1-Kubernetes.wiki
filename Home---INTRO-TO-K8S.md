@@ -52,7 +52,8 @@ DEPLOYMENT AND STATEFULSET - blueprint for my-app pods, you create deployments, 
 
 # MINIKUBE and KUBECTL - LOCAL SETUP
 
-# K8S CLI
+# K8S CLI - KUBECTL- configuring the MINIKUBE cluster
+      MINIKUBE CLI - start up/deleting the cluster      
 
 # K8S YAML CONFIGURATION FILES
 
