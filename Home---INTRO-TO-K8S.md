@@ -25,7 +25,7 @@ NODE AND POD - smallest unit of K8S, abstraction over container, usually 1 APP p
 
 4 PROCESSES ON MASTER NODE:
 
-1. API SERVER - cluster gateway, is load balanced.
+1. API SERVER - cluster gateway, is load balanced, enables interaction with cluster
 2. SCHEDULER - where to put the POD
 3. CONTROLLER MANAGER - detects cluster state changes
 4. ETCD - key value store - the cluster brain
