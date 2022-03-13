@@ -24,7 +24,7 @@ MINIKUBE needs virtualization - HyperVisor like KVM, Vbox
 
 VERSION OF K8S in MINIKUBE: `kubectl version`    CLIENT + SERVER VERSION
 
-``lukasz@lukasz-MS-7B18:~$ *kubectl get nodes*``
+lukasz@lukasz-MS-7B18:~$ *kubectl get nodes*
 ``NAME       STATUS   ROLES                  AGE    VERSION``
 ``minikube   Ready    control-plane,master   6d1h   v1.23.3``
 `
