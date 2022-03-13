@@ -5,8 +5,27 @@ Welcome to the Option1-Kubernetes wiki!
 OPEN SOURCE CONTAINER ORCHESTRATION TOOL DEVELOPED BY GOOGLE
 MANAGEMENT CONTAINERIZED APPLICATIONS IN DIFFERENT DEPLOYMENT ENVIRONMENTS - PHYSICAL | VIRTUAL | CLOUD
 
+FEATURES:
+-------------------------------
+HA OR NO DOWNTIME
+SCALABILITY OR HIGH PERFORMANCE
+DR - BACKUP AND RESTORE
+-------------------------------
 
 # K8S Architecture
+
+NODE AND POD - smallest unit of K8S, abstraction over container, usually 1 APP per POD,
+               each POD gets its own IP address, new IP address on re-creation
+
+SERVICE AND INGRESS - permanent IP address, lifecycle of POD and SERVICE not connected
+
+CONFIGMAP AND SECRET - external configuration of application like URL of database, credentials not in ConfigMap,
+                       used to store secret data like credentials, base64 encoded
+
+VOLUMES - data storage, storage on local machine, or remote, outside of the K8S cluster
+
+DEPLOYMENT AND STATEFULSET - blueprint for my-app pods, you create deployments, abstraction of PODs, for STATELESS APPS 
+                             for databases or STATEFUL APPS 
 
 # Main K8S Components 
 * POD
