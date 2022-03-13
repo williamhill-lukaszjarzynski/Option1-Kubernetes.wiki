@@ -9,3 +9,5 @@ DELETE DEPLOYMENT   `kubectl delete deployment [name]`
 #DEBUGGING PODS
 `kubectl logs [pod name]`
 `kubeclt exec -it [pod name] -- bin/bash`
+`kubectl describe pod [pod name]`
+
