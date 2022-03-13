@@ -17,6 +17,18 @@ kubectl get deployment
 kubectl get pod
 kubeclt get replicaset
 
+--------------------------------------------------------------------------------------------------------
+# kubectl apply -f [file name]
+
+# NGINX DEPLOYMENT
+# kubectl apply -f nginx-deployment.yaml
+
+
+
+
+
+
+
 
 
 
